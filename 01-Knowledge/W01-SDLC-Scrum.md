@@ -1,9 +1,9 @@
 # Vòng đời phát triển của 1 dự án (SDLC)
 ##### Gồm 7 giai đoạn:
-- **Thu thập và phân tích thông tin (Requirement Analysis)
+- **Thu thập và phân tích thông tin (Requirement Analysis)**
 	- Yêu cầu: Phân tích nhu cầu, yêu cầu, mục tiêu và kỳ vọng
 	- Kết quả:  tài liệu đặc tả yêu cầu phần mềm (UML - Mermaid)
-- **Lập kế hoạch (Planning hay Defining)
+- **Lập kế hoạch (Planning hay Defining)**
 	- Yêu cầu: Lập kế hoạch thực hiện thiết kế và xây dựng dự án
 		- Ai sẽ lãnh đạo dự án
 		- Kết quả đầu ra hoặc triển khai dự kiến
@@ -12,22 +12,22 @@
 		- Ngân sách cần thiết cho dự án
 		- Mọi cân nhắc về dự án cụ thể khác
 	- Kết quả: Ra được kế hoạch thực tế
-- **Thiết kế (Designing)
+- **Thiết kế (Designing)**
 	- Yêu cầu: Xác định được các yêu cầu cho kiến trúc dự án
 		- Kiến trúc: Ngôn ngữ lập trình? Phương pháp? Câu hỏi liên quan?
 		- Nền tảng: Chạy ở trên nền tảng gì? (Game --> bảng điều khiển, Mobile --> Apple, Android hay cả hai)
 		- Liên kết: Giao tiếp với nd nào? Máy chủ trung tâm? Các ứng dụng khác? Làm thế nào điều này sẽ xảy ra?
 	- Kết quả: Hoàn thành tài liệu thiết kế
-- **Lập trình (Development)
+- **Lập trình (Development)**
 	- Yêu cầu: Bắt đầu viết code và xây dựng theo tài liệu thiết kế và thông số đã vạch ra, ngôn ngữ và framework đã chọn
 	- Kết quả: Các chức năng của phần mềm
-- **Kiểm thử (Testing)
+- **Kiểm thử (Testing)**
 	- Yêu cầu: Thực hiện quá trình kiểm thử (Kiểm thử tham khảo tài liệu SRS)
 	- Kết quả: Sản phẩm hoàn thiện hơn sau các lỗi được chỉnh sửa hoặc các yêu cầu còn thiếu được phát triển, Testing report, User Acceptant Test
-- **Triển khai (Deployment)
+- **Triển khai (Deployment)**
 	- Yêu cầu: Triển khai phần mềm tới môi trường production để người dùng có thể bắt đầu sử dụng
 	- Kết quả: phần mềm đưa vào hoạt động thành công và thỏa mãn tất cả các yêu cầu thông qua việc xem xét và ký tên của các bên liên quan trong  Implementation Report (báo cáo triển khai),  và Maintenance Manual (Sổ tay Bảo trì) đã được giao cho mhóm bảo trì phần mềm, Training Manual (tài liệu đào tạo) đã được chuyển cho trainer / user và Tài liệu hướng dẫn sử dụng đã được chuyển đến người sử dụng
-- **Bảo trì và cập nhập
+- **Bảo trì và cập nhập**
 
 ##### Gồm 4 mô hình SDLC:
 - Thác nước (Waterfall)
@@ -40,7 +40,7 @@
 # Sự khác biệt giữa Waterfall và Scrum
 Waterfall là phát triển tuần tự, chia thành các giai đoạn rõ ràng, theo quy trình, hoàn thành từng giai đoạn trước khi chuyển sang giai đoạn tiếp theo.
 
-![Waterfall Diagram](../docs/waterfall.drawio.png)
+![Waterfall Diagram](../docs/Waterfall.drawio.png)
 
 Scrum là phát triển lặp lại theo chu trình ngắn gọn (Sprint)
 - **Sprint** là một chu kỳ phát triển ngắn, có thời gian cố định, thường từ 1–4 tuần
@@ -97,7 +97,7 @@ Nên chia thành các Story nhỏ hơn:
 - US-003: Quản lý sản phẩm hoặc tài liệu.
 - US-004: Xem báo cáo thống kê.
 
-**Mẫu User Story
+**Mẫu User Story**
 ```
 USER STORY
 ---
