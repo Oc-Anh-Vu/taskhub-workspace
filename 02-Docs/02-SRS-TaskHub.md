@@ -30,10 +30,7 @@
 	- Danh sách **Top công việc đang quá hạn (Overdue)** để sếp xử lý điểm nghẽn ngay
 	- Biểu đồ **Phân bổ khối lượng việc (Workload)** xem nhân viên nào đang quá tải, ai đang rảnh
 4. Cập nhật dữ liệu real-time ngay trên web và có sẵn 1 nút **Export Excel (CSV)** để sếp tải về kẹp vào slide họp giao ban
-
-
-
-
+---
 # TÀI LIỆU ĐẶC TẢ YÊU CẦU PHẦN MỀM (SRS) – DỰ ÁN TASKHUB
 **Phiên bản:** 0.1 (Draft – MVP) | **Quy mô sử dụng:** Nội bộ 20–50 nhân sự
 ## 1. Mục tiêu sản phẩm (Product Objectives)
