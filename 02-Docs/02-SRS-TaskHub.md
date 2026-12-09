@@ -1,35 +1,35 @@
 # Giả định và ràng buộc (Câu hỏi [[01-Clarifying-Questions]])
 ###### Xác thực, phân quyền
-1. ==🟡Dùng cơ chế **Admin tạo tài khoản hoặc gửi link mời qua Email (Invite-only)**.==
+1. Dùng cơ chế **Admin tạo tài khoản hoặc gửi link mời qua Email (Invite-only)**
 2. 
-3. ==🟡3 vai trò được tách riêng==
-4. ==🟡**Admin/Sếp** (toàn quyền hệ thống + xem báo cáo mọi dự án), **Manager** (tạo dự án, thêm thành viên, quản lý toàn bộ task trong dự án mình phụ trách), và **Member** (xem dự án được tham gia, cập nhật trạng thái task của mình, bình luận)==
-5. ==🟡**Project-scoped** — Nhân viên chỉ thấy các dự án mà mình là thành viên. Riêng Sếp/Admin thấy toàn bộ dự án để theo dõi tổng thể.==
+3. 3 vai trò được tách riêng
+4. **Admin/Sếp** (toàn quyền hệ thống + xem báo cáo mọi dự án), **Manager** (tạo dự án, thêm thành viên, quản lý toàn bộ task trong dự án mình phụ trách), và **Member** (xem dự án được tham gia, cập nhật trạng thái task của mình, bình luận)
+5. **Project-scoped** — Nhân viên chỉ thấy các dự án mà mình là thành viên. Riêng Sếp/Admin thấy toàn bộ dự án để theo dõi tổng thể
 ###### Cấu trúc, Công việc
-1. ==🟡Giới hạn **tối đa 1 cấp** (`Project → Task → Subtask`)==
-2. ==🟡Mỗi task hoặc subtask chỉ có **1 người chịu trách nhiệm chính (Single Assignee)**==
-3. ==🟡Subtask được phép giao cho người khác với người làm task cha.==
-4. ==🟡**Chặn đóng task cha** nếu vẫn còn subtask chưa hoàn thành. Tuy nhiên, khi tất cả subtask đã xong, hệ thống **không tự động đóng task cha** mà chỉ hiện gợi ý/thông báo để người phụ trách task cha vào kiểm tra lần cuối rồi tự bấm hoàn thành.==
+1. Giới hạn **tối đa 1 cấp** (`Project → Task → Subtask`)
+2. Mỗi task hoặc subtask chỉ có **1 người chịu trách nhiệm chính (Single Assignee)**
+3. Subtask được phép giao cho người khác với người làm task cha
+4. **Chặn đóng task cha** nếu vẫn còn subtask chưa hoàn thành. Tuy nhiên, khi tất cả subtask đã xong, hệ thống **không tự động đóng task cha** mà chỉ hiện gợi ý/thông báo để người phụ trách task cha vào kiểm tra lần cuối rồi tự bấm hoàn thành
 ###### Trang thái, Sự phụ thuộc
-1. ==🟡Cố định 4 trạng thái  toàn hệ thống (`To Do` → `In Progress` → `In Review` → `Done`)==
-2. ==🟡Cho phép kéo thả linh hoạt trên bảng Kanban==
+1. Cố định 4 trạng thái  toàn hệ thống (`To Do` → `In Progress` → `In Review` → `Done`)
+2. Cho phép kéo thả linh hoạt trên bảng Kanban
 3. Với quy tắc _"phải làm xong việc trước mới làm được việc sau"_:
-	- ==🟡Chặn cứng (Hard block) và kèm thông báo rõ _"Đang bị chặn bởi Task #[Tên task]"==
-	- ==🟡Hệ thống tự động kiểm tra đồ thị phụ thuộc (Cycle Detection) trước khi lưu; nếu phát hiện vòng lặp (A → B → A) sẽ báo lỗi ngay lập tức.==
-	- ==🟡Cho phép 1 task phụ thuộc vào **nhiều** task trước cùng lúc==
+	- Chặn cứng (Hard block) và kèm thông báo rõ _"Đang bị chặn bởi Task #[Tên task]"
+	- Hệ thống tự động kiểm tra đồ thị phụ thuộc (Cycle Detection) trước khi lưu; nếu phát hiện vòng lặp (A → B → A) sẽ báo lỗi ngay lập tức.
+	- Cho phép 1 task phụ thuộc vào **nhiều** task trước cùng lúc
 ###### Hệ thống thông báo
-1. ==🟡Chỉ gửi thông báo ở **4 sự kiện thực sự cần hành động** để tránh spam: (1) Được giao việc mới, (2) Thay đổi deadline, (3) Task tiền đề vừa hoàn thành (để người làm task sau biết mà bắt đầu), và (4) Được `@tag` tên trong bình luận==
-2. ==🟡Gồm Người được giao việc (Assignee) và Người tạo/Quản lý task đó==
-3. ==🟡Bản MVP làm **In-app Notification (hình quả chuông real-time trên web)** kết hợp **gửi Email cho các cảnh báo quan trọng** (như mới được giao việc hoặc sắp quá hạn 24h)==
+1. Chỉ gửi thông báo ở **4 sự kiện thực sự cần hành động** để tránh spam: (1) Được giao việc mới, (2) Thay đổi deadline, (3) Task tiền đề vừa hoàn thành (để người làm task sau biết mà bắt đầu), và (4) Được `@tag` tên trong bình luận
+2. Gồm Người được giao việc (Assignee) và Người tạo/Quản lý task đó
+3. Bản MVP làm **In-app Notification (hình quả chuông real-time trên web)** kết hợp **gửi Email cho các cảnh báo quan trọng** (như mới được giao việc hoặc sắp quá hạn 24h)
 4. Đã có câu trả lời
 ###### Tìm kiếm, Lọc, Báo cáo
-1. ==🟡Tìm kiếm theo **Tên task, Mã task**; Bộ lọc kết hợp theo **Dự án, Trạng thái, Người thực hiện, Khoảng thời gian Deadline**==
-2. ==🟡Chỉ cần thiết kế **Database Indexing** chuẩn (trên PostgreSQL/MySQL) kết hợp phân trang (Pagination) là tìm kiếm dưới 100ms, chưa cần tốn tiền thuê server chạy Elasticsearch==
-3. ==🟡Xây dựng 1 màn hình **Executive Dashboard** gồm 3 khối thông tin cốt lõi:==
-	- ==🟡Thanh tiến độ `% hoàn thành` của từng dự án==
-	- ==🟡Danh sách **Top công việc đang quá hạn (Overdue)** để sếp xử lý điểm nghẽn ngay==
-	- ==🟡Biểu đồ **Phân bổ khối lượng việc (Workload)** xem nhân viên nào đang quá tải, ai đang rảnh==
-4. ==🟡Cập nhật dữ liệu real-time ngay trên web và có sẵn 1 nút **Export Excel (CSV)** để sếp tải về kẹp vào slide họp giao ban==
+1. Tìm kiếm theo **Tên task, Mã task**; Bộ lọc kết hợp theo **Dự án, Trạng thái, Người thực hiện, Khoảng thời gian Deadline**
+2. Chỉ cần thiết kế **Database Indexing** chuẩn (trên PostgreSQL/MySQL) kết hợp phân trang (Pagination) là tìm kiếm dưới 100ms, chưa cần tốn tiền thuê server chạy Elasticsearch
+3. Xây dựng 1 màn hình **Executive Dashboard** gồm 3 khối thông tin cốt lõi:
+	- Thanh tiến độ `% hoàn thành` của từng dự án
+	- Danh sách **Top công việc đang quá hạn (Overdue)** để sếp xử lý điểm nghẽn ngay
+	- Biểu đồ **Phân bổ khối lượng việc (Workload)** xem nhân viên nào đang quá tải, ai đang rảnh
+4. Cập nhật dữ liệu real-time ngay trên web và có sẵn 1 nút **Export Excel (CSV)** để sếp tải về kẹp vào slide họp giao ban
 
 
 
