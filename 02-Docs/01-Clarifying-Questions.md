@@ -1,6 +1,6 @@
 Các câu hỏi làm rõ yêu cầu:
 ##### Xác thực, phân quyền
-1. "Nhân viên vào tạo tài khoản" là cho phép tự đăng ký công khai (Self-registration) hay phải do Admin mời qua email?
+1. "Nhân viên vào tạo tài khoản" là cho phép tự đăng ký công khai (Self-registration) hay phải do Admin mời qua email? 
 2. Nếu cho tự đăng ký, có giới hạn theo tên miền email công ty (ví dụ `@company.com`) hoặc cần Admin duyệt trước khi vào hệ thống không?
 3. Trong đề tài gồm 3 vai trò: Nhân Viên - Quản Lý - Sếp thì "Sếp" và "Quản lý" là cùng một vai trò (Role) hay tách riêng?
 4. Cụ thể ở từng thao tác (tạo/xóa dự án, tạo/sửa/xóa task, giao việc, xem báo cáo), quyền của từng vai trò khác nhau như thế nào?
@@ -12,7 +12,7 @@ Các câu hỏi làm rõ yêu cầu:
 3. Một việc con có thể giao cho người khác với người làm việc cha không?
 4. Khi tất cả việc con đã hoàn thành, việc cha có tự động chuyển sang trạng thái "Hoàn thành" không? Ngược lại, hệ thống có chặn không cho đóng việc cha nếu vẫn còn việc con chưa xong không?
 
-###### Trang thái, Sự phụ thuộc
+##### Trang thái, Sự phụ thuộc
 1. Các trạng thái là cố định toàn hệ thống (ví dụ: _To Do → In Progress → Review → Done_) hay mỗi Quản lý được tự định nghĩa trạng thái riêng cho dự án của họ?
 2. Có quy định luồng chuyển trạng thái bắt buộc không (ví dụ: không được nhảy thẳng từ _To Do_ sang _Done_ mà bỏ qua _Review_)?
 3. Với quy tắc _"phải làm xong việc trước mới làm được việc sau"_:

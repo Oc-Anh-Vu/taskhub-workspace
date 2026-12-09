@@ -122,3 +122,21 @@ Priority: [High / Medium / Low]
 Notes / Dependencies:
 [Quy tắc nghiệp vụ, ghi chú hoặc chức năng phụ thuộc nếu có.]
 ```
+
+# FR và NFR
+**Yêu cầu chức năng (Functional Requirements - FR: hệ thống làm ĐƯỢC gì)**
+- là các thông số kỹ thuật chi tiết xác định những hành động, hành vi và chức năng mà một hệ thống phải có khả năng thực hiện để đáp ứng mục đích dự kiến.
+- **Đặc điểm chính:**
+	- Hành động cụ thể
+	- Tương tác giữa người dùng và hệ thống
+	- Phản hồi và đầu ra của hệ thống
+	- Xử lý dữ liệu
+
+**Yêu cầu phi chức năng (Non-Functional Requirements - NFR: hệ thống làm TỐT đến mức nào về hiệu năng, bảo mật, khả dụng)**
+- là các thuộc tính chất lượng của hệ thống, xác định hệ thống hoạt động như thế nào thay vì nó thực hiện những gì.
+- **Đặc điểm chính:**
+	- Hiệu suất
+	- Khả năng mở rộng
+	- Khả năng sử dụng
+	- Độ tin cậy
+	- Bảo mật
